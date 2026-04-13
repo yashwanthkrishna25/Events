@@ -1,0 +1,8 @@
+backend/bin/
+*.class
+*.jar
+node_modules/
+.env
+bin/
+target/
+.idea/

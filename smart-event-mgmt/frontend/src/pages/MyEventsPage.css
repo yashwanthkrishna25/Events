@@ -1,0 +1,46 @@
+.myevents-page { padding: 80px 40px 60px; }
+.myevents-container { max-width: 860px; margin: 0 auto; }
+.myevents-header {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  margin-bottom: 32px;
+}
+.myevents-title { font-family: 'Syne', sans-serif; font-size: 36px; font-weight: 800; margin-bottom: 8px; }
+.myevents-subtitle { color: var(--text-secondary); font-size: 15px; }
+.myevents-avatar {
+  width: 60px; height: 60px; border-radius: 50%;
+  background: linear-gradient(135deg,#6C63FF,#A78BFA);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 24px; font-weight: 800; flex-shrink: 0;
+}
+.student-info-card {
+  display: grid; grid-template-columns: repeat(auto-fit,minmax(160px,1fr));
+  gap: 16px; background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 24px; margin-bottom: 32px;
+}
+.info-item { display: flex; flex-direction: column; gap: 4px; }
+.info-label { font-size: 11px; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.08em; }
+.info-value { font-size: 14px; font-weight: 600; color: var(--text-primary); }
+.myevents-list { display: flex; flex-direction: column; gap: 16px; }
+.myevent-card {
+  display: flex; gap: 20px; align-items: flex-start;
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 24px; transition: var(--transition);
+}
+.myevent-card:hover { border-color: var(--border-hover); transform: translateY(-2px); }
+.myevent-icon { font-size: 36px; flex-shrink: 0; }
+.myevent-body { flex: 1; min-width: 0; }
+.myevent-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+.myevent-top h3 { font-size: 18px; font-weight: 700; }
+.myevent-meta { font-size: 13px; color: var(--text-secondary); margin-bottom: 14px; }
+.cert-banner {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+  background: rgba(16,185,129,0.08); border: 1px solid rgba(16,185,129,0.2);
+  border-radius: 12px; padding: 14px 18px;
+}
+.cert-banner span { font-size: 14px; color: #10B981; font-weight: 600; }
+.myevent-actions { display: flex; flex-direction: column; gap: 8px; flex-shrink: 0; }
+@media (max-width: 600px) {
+  .myevents-page { padding: 80px 20px 40px; }
+  .myevent-card { flex-direction: column; }
+  .cert-banner { flex-direction: column; align-items: flex-start; }
+}

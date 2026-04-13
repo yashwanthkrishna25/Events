@@ -1,0 +1,5 @@
+
+echo backend/jdk17/ >> .gitignore
+echo backend/bin/ >> .gitignore
+echo node_modules/ >> .gitignore
+echo *.class >> .gitignore
